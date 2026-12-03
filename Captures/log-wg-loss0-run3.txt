@@ -1,0 +1,58 @@
+No tunnel. Baseline is measured gateway to gateway.
+Mode: none
+tcpdump: listening on gwA-wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+Mode: wg
+PING 10.2.2.10 (10.2.2.10) 56(84) bytes of data.
+64 bytes from 10.2.2.10: icmp_seq=1 ttl=62 time=3.57 ms
+64 bytes from 10.2.2.10: icmp_seq=2 ttl=62 time=4.75 ms
+64 bytes from 10.2.2.10: icmp_seq=3 ttl=62 time=4.25 ms
+
+--- 10.2.2.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2675ms
+rtt min/avg/max/mdev = 3.572/4.187/4.745/0.480 ms
+9 packets captured
+9 packets received by filter
+0 packets dropped by kernel
+tcpdump: listening on wg0, link-type RAW (Raw IP), snapshot length 262144 bytes
+tcpdump: listening on gwA-wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+PING 10.2.2.10 (10.2.2.10) 64(92) bytes of data.
+72 bytes from 10.2.2.10: icmp_seq=1 ttl=62 time=9.80 ms
+72 bytes from 10.2.2.10: icmp_seq=2 ttl=62 time=5.69 ms
+72 bytes from 10.2.2.10: icmp_seq=3 ttl=62 time=2.60 ms
+72 bytes from 10.2.2.10: icmp_seq=4 ttl=62 time=3.16 ms
+72 bytes from 10.2.2.10: icmp_seq=5 ttl=62 time=9.40 ms
+
+--- 10.2.2.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4189ms
+rtt min/avg/max/mdev = 2.596/6.130/9.798/3.021 ms
+5 packets captured
+5 packets received by filter
+0 packets dropped by kernel
+5 packets captured
+5 packets received by filter
+0 packets dropped by kernel
+tcpdump: listening on wg0, link-type RAW (Raw IP), snapshot length 262144 bytes
+tcpdump: listening on gwA-wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+PING 10.2.2.10 (10.2.2.10) 1400(1428) bytes of data.
+1408 bytes from 10.2.2.10: icmp_seq=1 ttl=62 time=5.48 ms
+1408 bytes from 10.2.2.10: icmp_seq=2 ttl=62 time=3.31 ms
+1408 bytes from 10.2.2.10: icmp_seq=3 ttl=62 time=12.7 ms
+1408 bytes from 10.2.2.10: icmp_seq=4 ttl=62 time=6.18 ms
+1408 bytes from 10.2.2.10: icmp_seq=5 ttl=62 time=5.06 ms
+
+--- 10.2.2.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4022ms
+rtt min/avg/max/mdev = 3.312/6.540/12.663/3.204 ms
+5 packets captured
+5 packets received by filter
+0 packets dropped by kernel
+5 packets captured
+5 packets received by filter
+0 packets dropped by kernel
+== wg-loss0-run3: first handshake packets ==
+1795960392.468024 IP 192.0.2.1.51820 > 192.0.2.6.51820: UDP, length 148
+1795960392.469027 IP 192.0.2.6.51820 > 192.0.2.1.51820: UDP, length 92
+1795960392.469508 IP 192.0.2.1.51820 > 192.0.2.6.51820: UDP, length 128
+1795960392.471174 IP 192.0.2.6.51820 > 192.0.2.1.51820: UDP, length 128
+1795960394.142597 IP 192.0.2.1.51820 > 192.0.2.6.51820: UDP, length 128
+1795960394.143646 IP 192.0.2.6.51820 > 192.0.2.1.51820: UDP, length 128

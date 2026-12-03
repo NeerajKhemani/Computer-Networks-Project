@@ -1,0 +1,58 @@
+No tunnel. Baseline is measured gateway to gateway.
+Mode: none
+tcpdump: listening on gwA-wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+Mode: tcp
+PING 10.2.2.10 (10.2.2.10) 56(84) bytes of data.
+64 bytes from 10.2.2.10: icmp_seq=1 ttl=62 time=0.812 ms
+64 bytes from 10.2.2.10: icmp_seq=2 ttl=62 time=4.29 ms
+64 bytes from 10.2.2.10: icmp_seq=3 ttl=62 time=3.88 ms
+
+--- 10.2.2.10 ping statistics ---
+3 packets transmitted, 3 received, 0% packet loss, time 2006ms
+rtt min/avg/max/mdev = 0.812/2.993/4.291/1.551 ms
+82 packets captured
+84 packets received by filter
+0 packets dropped by kernel
+tcpdump: listening on tun0, link-type RAW (Raw IP), snapshot length 262144 bytes
+tcpdump: listening on gwA-wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+PING 10.2.2.10 (10.2.2.10) 64(92) bytes of data.
+72 bytes from 10.2.2.10: icmp_seq=1 ttl=62 time=2.33 ms
+72 bytes from 10.2.2.10: icmp_seq=2 ttl=62 time=0.964 ms
+72 bytes from 10.2.2.10: icmp_seq=3 ttl=62 time=1.37 ms
+72 bytes from 10.2.2.10: icmp_seq=4 ttl=62 time=1.91 ms
+72 bytes from 10.2.2.10: icmp_seq=5 ttl=62 time=0.882 ms
+
+--- 10.2.2.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4028ms
+rtt min/avg/max/mdev = 0.882/1.490/2.329/0.554 ms
+5 packets captured
+5 packets received by filter
+0 packets dropped by kernel
+17 packets captured
+17 packets received by filter
+0 packets dropped by kernel
+tcpdump: listening on gwA-wan, link-type EN10MB (Ethernet), snapshot length 262144 bytes
+tcpdump: listening on tun0, link-type RAW (Raw IP), snapshot length 262144 bytes
+PING 10.2.2.10 (10.2.2.10) 1400(1428) bytes of data.
+1408 bytes from 10.2.2.10: icmp_seq=1 ttl=62 time=1.24 ms
+1408 bytes from 10.2.2.10: icmp_seq=2 ttl=62 time=53.0 ms
+1408 bytes from 10.2.2.10: icmp_seq=3 ttl=62 time=1.62 ms
+1408 bytes from 10.2.2.10: icmp_seq=4 ttl=62 time=2.04 ms
+1408 bytes from 10.2.2.10: icmp_seq=5 ttl=62 time=0.351 ms
+
+--- 10.2.2.10 ping statistics ---
+5 packets transmitted, 5 received, 0% packet loss, time 4038ms
+rtt min/avg/max/mdev = 0.351/11.658/53.039/20.697 ms
+5 packets captured
+5 packets received by filter
+0 packets dropped by kernel
+18 packets captured
+19 packets received by filter
+0 packets dropped by kernel
+== tcp-loss5-run1: first handshake packets ==
+1795967911.201999 IP 192.0.2.6.43838 > 192.0.2.1.1195: Flags [S], seq 4114384034, win 64240, options [mss 1460,sackOK,TS val 4079084206 ecr 0,nop,wscale 10], length 0
+1795967911.202013 IP 192.0.2.1.1195 > 192.0.2.6.43838: Flags [S.], seq 2580222974, ack 4114384035, win 65160, options [mss 1460,sackOK,TS val 1728503106 ecr 4079084206,nop,wscale 10], length 0
+1795967911.202044 IP 192.0.2.6.43838 > 192.0.2.1.1195: Flags [.], ack 1, win 63, options [nop,nop,TS val 4079084206 ecr 1728503106], length 0
+1795967911.202295 IP 192.0.2.6.43838 > 192.0.2.1.1195: Flags [P.], seq 1:17, ack 1, win 63, options [nop,nop,TS val 4079084206 ecr 1728503106], length 16
+1795967911.202299 IP 192.0.2.1.1195 > 192.0.2.6.43838: Flags [.], ack 17, win 64, options [nop,nop,TS val 1728503106 ecr 4079084206], length 0
+1795967911.203023 IP 192.0.2.1.1195 > 192.0.2.6.43838: Flags [P.], seq 1:29, ack 17, win 64, options [nop,nop,TS val 1728503107 ecr 4079084206], length 28

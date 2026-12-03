@@ -1,0 +1,9 @@
+handshake-wg-loss0-run1.pcap: round trip 0.85 ms, handshake time 1.19 ms
+handshake-wg-loss0-run2.pcap: round trip 0.42 ms, handshake time 1.43 ms
+handshake-wg-loss0-run3.pcap: round trip 1.00 ms, handshake time 1.48 ms
+handshake-wg-loss2-run1.pcap: round trip 0.43 ms, handshake time 0.87 ms
+handshake-wg-loss2-run2.pcap: round trip 0.53 ms, handshake time 0.99 ms
+handshake-wg-loss2-run3.pcap: round trip 0.76 ms, handshake time 1.23 ms
+handshake-wg-loss5-run1.pcap: round trip 2.26 ms, handshake time 4.86 ms
+handshake-wg-loss5-run2.pcap: round trip 2.92 ms, handshake time 4.97 ms
+handshake-wg-loss5-run3.pcap: round trip 1.01 ms, handshake time 1.99 ms
